@@ -3,7 +3,7 @@ import re
 from datetime import timedelta
 from urllib.parse import urljoin
 
-import mistralai.workflows as workflows
+from mistralai import workflows
 from pydantic import BaseModel, Field
 
 with workflows.workflow.unsafe.imports_passed_through():
